@@ -1,0 +1,28 @@
+Nome: Hades Castilho de Barros
+Data: 26 de out, 2026
+
+
+Comandos para chegar até a pasta da task final
+- cd vemser-18
+- cd 02-docker
+- cd 02-task-final
+
+Comando para executar o compose.yaml e buildar, criar e iniciar a imagem e já enviar para a porta
+-docker compose up --build --detach
+
+Ver os containers que foram iniciados
+-docker compose ps
+
+Faz a build da imagem e envia para o dockerhub
+-docker build --tag hadescastilho/02-task-final .
+
+Inicia o processo do container
+docker run --detach --name todo --publish 8083:3000 hadescastilho/02-task-final
+
+login no docker
+-docker login -u <usuario>
+
+Comando para retirar o gerenciador de credenciais para permitir login no ubuntu
+nano ~/.docker/config.json
+
+Após fazer login fiz push nas imagens locais
