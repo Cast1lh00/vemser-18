@@ -1,3 +1,5 @@
+package exercicio1;
+
 public class Produto {
 
     private String nome;

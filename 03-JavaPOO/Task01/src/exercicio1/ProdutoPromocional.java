@@ -1,3 +1,5 @@
+package exercicio1;
+
 public class ProdutoPromocional extends Produto{
 
     private double descontoPercentual;
