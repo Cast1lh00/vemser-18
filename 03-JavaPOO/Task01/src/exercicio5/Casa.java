@@ -3,15 +3,15 @@ package exercicio5;
 public class Casa extends Imovel {
 
     private double tamanhoQuintal;
-    private boolean possuiPiscina;
+    private String possuiPiscina;
 
-    public Casa(String endereco, double areaTotal, double valorBaseAluguel, double tamanhoQuintal, boolean possuiPiscina) {
+    public Casa(String endereco, double areaTotal, double valorBaseAluguel, double tamanhoQuintal, String possuiPiscina) {
         super(endereco, areaTotal, valorBaseAluguel);
         this.tamanhoQuintal = tamanhoQuintal;
         this.possuiPiscina = possuiPiscina;
     }
 
-    public boolean isPossuiPiscina() {
+    public String PossuiPiscina() {
         return possuiPiscina;
     }
 
@@ -20,12 +20,12 @@ public class Casa extends Imovel {
     }
 
     @Override
-    public void calcularValorTotalLocacao(){
-        if (isPossuiPiscina() == true){
-            double valorTotal = getValorBaseAluguel() + (getValorBaseAluguel()*0.1);
+    public double calcularValorTotalLocacao() {
+
+        if (PossuiPiscina() == "Sim") {
+            return getValorBaseAluguel() + (getValorBaseAluguel() * 0.1);
         } else {
-            double valorTotal = getValorBaseAluguel();        }
+            return getValorBaseAluguel();
+        }
     }
-
-
 }

@@ -14,10 +14,10 @@ public class Main {
         System.out.println("\n=== Batalha ===");
 
         System.out.println(arqueiro.getNome() + " ataca " + guerreiro.getNome());
-        arqueiro.atacar(guerreiro, 30);
+        arqueiro.atacar(guerreiro);
 
         System.out.println(guerreiro.getNome() + " ataca " + mago.getNome());
-        guerreiro.atacar(mago, 25);
+        guerreiro.atacar(mago);
 
         System.out.println(mago.getNome() + " usa ataque especial em " + arqueiro.getNome());
         mago.ataqueEspecial(arqueiro, 40, 30);

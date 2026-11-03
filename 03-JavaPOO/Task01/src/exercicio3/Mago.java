@@ -13,6 +13,14 @@ public class Mago extends Personagem{
         return mana;
     }
 
+
+    @Override
+    public void atacar(Personagem alvo) {
+        int danoBase = 8;
+        alvo.receberDano(danoBase);
+    }
+
+
     public void ataqueEspecial(Personagem alvo, int dano, int mana){
 
         if(this.mana>mana){

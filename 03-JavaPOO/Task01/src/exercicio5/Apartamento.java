@@ -20,9 +20,9 @@ public class Apartamento extends Imovel{
     }
 
     @Override
-    public void calcularValorTotalLocacao(){
-
+    public double calcularValorTotalLocacao(){
         double valorTotal = getValorBaseAluguel() + this.valorCondominio;
+        return valorTotal;
 
     }
 }

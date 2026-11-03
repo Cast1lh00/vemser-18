@@ -32,9 +32,10 @@ public class Main {
                 System.out.println("Digite o tamanho do quintal: ");
                 double tamanhoQuintal = ler.nextDouble();
 
+                ler.nextLine();
                 System.out.println("Possui piscina? (s/n)");
                 String resposta = ler.nextLine();
-                boolean simOuNao = resposta.equalsIgnoreCase("s");
+                String simOuNao = resposta.equalsIgnoreCase("s") ? "Sim" : "Nao";
 
                 portfolio[i] = new Casa(endereco, areaTotal, valorBaseAluguel, tamanhoQuintal, simOuNao);
 
@@ -78,7 +79,7 @@ public class Main {
                 System.out.println("Área total: " + casa.getAreaTotal() + " m²");
                 System.out.println("Valor base do aluguel: R$ " + casa.getValorBaseAluguel());
                 System.out.println("Tamanho do quintal: " + casa.getTamanhoQuintal() + " m²");
-                System.out.println("Possui piscina: " + (casa.isPossuiPiscina() ? "Sim" : "Não"));
+                System.out.println("Possui piscina: " + casa.PossuiPiscina());
 
             } else {
                 Apartamento apartamento = (Apartamento) portfolio[i];

@@ -35,7 +35,7 @@ public class Personagem {
   }
 
 
-  public void atacar(Personagem alvo, int dano){
-        alvo.receberDano(dano);
+  public void atacar(Personagem alvo){
+        alvo.receberDano(10);
   }
 }

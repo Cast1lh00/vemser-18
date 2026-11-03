@@ -20,15 +20,15 @@ public class Arqueiro extends Personagem{
         super.receberDano(dano);
     }
 
-    @Override
-    public void atacar(Personagem alvo, int dano){
-
+    
+    public void atacar(Personagem alvo){
+        int danoBase = 30;
         Random aleatorio = new Random();
 
         if(aleatorio.nextInt(100) < 25){
-            alvo.receberDano(dano+critico);
+            alvo.receberDano(danoBase+critico);
         } else {
-            alvo.receberDano(dano);
+            alvo.receberDano(danoBase);
         }
     }
 

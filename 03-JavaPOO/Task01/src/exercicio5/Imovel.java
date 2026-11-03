@@ -24,8 +24,11 @@ public class Imovel {
         return valorBaseAluguel;
     }
 
-    public void calcularValorTotalLocacao(){
-        getValorBaseAluguel();
+    public double calcularValorTotalLocacao(){
+
+
+        return getValorBaseAluguel();
+
     }
 
 }

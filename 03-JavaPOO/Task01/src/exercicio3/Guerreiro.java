@@ -21,8 +21,9 @@ public class Guerreiro extends Personagem{
     }
 
     @Override
-    public void atacar(Personagem alvo, int dano){
-        alvo.receberDano(dano);
+    public void atacar(Personagem alvo){
+        int danoBase = 25;
+        alvo.receberDano(danoBase);
     }
 
 

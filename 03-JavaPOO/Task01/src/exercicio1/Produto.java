@@ -3,9 +3,9 @@ package exercicio1;
 public class Produto {
 
     private String nome;
-    private int precoBase;
+    private double precoBase;
 
-    public Produto(String nome, int precoBase) {
+    public Produto(String nome, double precoBase) {
         this.nome = nome;
         this.precoBase = precoBase;
     }
@@ -14,7 +14,7 @@ public class Produto {
         return nome;
     }
 
-    public int getPrecoBase() {
+    public double getPrecoBase() {
         return precoBase;
     }
 
