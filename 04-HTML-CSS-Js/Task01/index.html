@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="HealTec: plano de saúde acessível e completo, com planos individuais, familiares e empresariais.">
     <title>HealTec - Seu Plano de Saúde</title>
-    <link rel="icon" href="./healtec-favicon.ico" sizes="any">
-    <link rel="icon" href="./healtec-favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="./img/healtec-favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="./img/healtec-favicon.png" type="image/png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
@@ -74,6 +74,9 @@
                     <div class="hero__actions">
                         <a class="btn btn--primary" href="contato.html">Simular Plano de Saúde</a>
                         <a class="btn btn--secondary" href="planos.html">Conhecer Nossos Planos</a>
+                        <button type="button" class="btn btn--secondary" id="btnFiltroVisual" aria-pressed="false">
+                            Filtro de imagens (preto e branco)
+                        </button>
                     </div>
                 </div>
             </div>
@@ -85,7 +88,7 @@
 
                 <ul class="cards cards--3" role="list">
                     <li class="card">
-                        <img src="./img/sos.svg" alt="Simbolo de SOS" width="56" height="56">
+                        <img src="./img/sos.svg" alt="" width="56" height="56">
                         <div>
                             <h3>Urgência e Emergência</h3>
                             <p><a class="card__phone" href="tel:08005551212">0800 555 1212</a></p>
@@ -94,7 +97,7 @@
                     </li>
 
                     <li class="card">
-                        <img src="./img/amplaRede.svg" alt="imagem de predio" width="56" height="56">
+                        <img src="./img/amplaRede.svg" alt="" width="56" height="56">
                         <div>
                             <h3>Rede Credenciada</h3>
                             <p>Busque médicos, clínicas e hospitais na nossa rede.</p>
@@ -103,7 +106,7 @@
                     </li>
 
                     <li class="card">
-                        <img src="./img/whatsapp.svg" alt="icone do whatsapp" width="56" height="56">
+                        <img src="./img/whatsapp.svg" alt="" width="56" height="56">
                         <div>
                             <h3>Canais de Atendimento</h3>
                             <p>
@@ -144,7 +147,7 @@
                 </div>
 
                 <figure class="diferenciais__figure">
-                    <img src="./img/medicoConversando.webp" alt="Médico conversando com um paciente idoso durante uma consulta em um consultório" width="480" height="360">
+                    <img src="./img/medicoConversando.webp" alt="Médico conversando com um paciente idoso durante uma consulta em um consultório" width="480" height="480">
                     <figcaption>Atendimento humano, do primeiro contato à consulta.</figcaption>
                 </figure>
             </div>
@@ -181,6 +184,5 @@
         <p class="footer__copy">© <span id="anoAtual">2026</span> HealTec. Todos os direitos reservados.</p>
     </footer>
 
-    <script src="js/script.js" defer></script>
 </body>
 </html>
