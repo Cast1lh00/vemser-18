@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HealTec: plano de saúde acessível e completo, com planos individuais, familiares e empresariais.">
+    <title>HealTec - Seu Plano de Saúde</title>
+    <link rel="icon" href="./healtec-favicon.ico" sizes="any">
+    <link rel="icon" href="./healtec-favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
+
+        <div class="topbar">
+            <div class="topbar__inner">
+                <div class="topbar__controls" role="group" aria-label="Ajustes de acessibilidade">
+                    <button type="button" id="btnDiminuirFonte" aria-label="A-, diminuir tamanho da fonte">A-</button>
+                    <button type="button" id="btnVoltarAoNormal" aria-label="Normal, restaurar tamanho padrão da fonte">Normal</button>
+                    <button type="button" id="btnAumentarFonte" aria-label="A+, aumentar tamanho da fonte">A+</button>
+                    <button type="button" id="btnMudarContraste" aria-pressed="false">Alto Contraste</button>
+                </div>
+
+                <a class="topbar__emergency" href="tel:08005551212">
+                    Emergência 24h: 0800 555 1212
+                </a>
+            </div>
+        </div>
+
+        <div class="header">
+            <div class="header__inner">
+                <a class="logo" href="index.html">
+                    <img src="./img/healtec-favicon.svg" alt="" width="48" height="48">
+                    <span class="logo__text">
+                        HealTec
+                        <small>Seu plano de saúde</small>
+                    </span>
+                </a>
+
+                <nav class="nav" aria-label="Navegação principal">
+                    <a href="index.html" aria-current="page">Início</a>
+                    <a href="planos.html">Planos e Coberturas</a>
+                    <a href="contato.html">Cotação e Contato</a>
+                    <a href="contato.html#ouvidoria" class="nav__cta">Fale Conosco / Ouvidoria</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main id="conteudo-principal">
+        <section class="hero" aria-labelledby="titulo-hero">
+            <div class="hero__media">
+                <img
+                    src="./img/familiaFeliz.webp"
+                    alt="Família sorrindo ao lado de uma médica ao redor de uma paciente idosa em um quarto hospitalar claro"
+                    width="1200"
+                    height="675"
+                    decoding="async">
+            </div>
+
+            <div class="hero__inner">
+                <div class="hero__content">
+                    <p class="hero__tag">Plano de saúde acessível e completo</p>
+                    <h1 id="titulo-hero">Saúde de qualidade e acessível para todos</h1>
+                    <p class="hero__text">
+                        A HealTec une tecnologia, acolhimento e preços que cabem no seu bolso.
+                        Planos individuais, familiares e empresariais sem burocracia.
+                    </p>
+                    <div class="hero__actions">
+                        <a class="btn btn--primary" href="contato.html">Simular Plano de Saúde</a>
+                        <a class="btn btn--secondary" href="planos.html">Conhecer Nossos Planos</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="titulo-atendimento">
+            <div class="container">
+                <h2 id="titulo-atendimento">Atendimento rápido</h2>
+
+                <ul class="cards cards--3" role="list">
+                    <li class="card">
+                        <img src="./img/sos.svg" alt="Simbolo de SOS" width="56" height="56">
+                        <div>
+                            <h3>Urgência e Emergência</h3>
+                            <p><a class="card__phone" href="tel:08005551212">0800 555 1212</a></p>
+                            <p>Toque no número para ligar.</p>
+                        </div>
+                    </li>
+
+                    <li class="card">
+                        <img src="./img/amplaRede.svg" alt="imagem de predio" width="56" height="56">
+                        <div>
+                            <h3>Rede Credenciada</h3>
+                            <p>Busque médicos, clínicas e hospitais na nossa rede.</p>
+                            <p><a href="planos.html">Ver planos e coberturas</a></p>
+                        </div>
+                    </li>
+
+                    <li class="card">
+                        <img src="./img/whatsapp.svg" alt="icone do whatsapp" width="56" height="56">
+                        <div>
+                            <h3>Canais de Atendimento</h3>
+                            <p>
+                                <a href="https://wa.me/5551900000000">WhatsApp</a> e
+                                <a href="tel:08005551212">telefone</a>.
+                            </p>
+                            <p>Canais acessíveis para todas as pessoas.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section section--alt" aria-labelledby="titulo-diferenciais">
+            <div class="container diferenciais">
+                <div>
+                    <h2 id="titulo-diferenciais">Por que escolher a HealTec?</h2>
+
+                    <ul class="cards cards--3" role="list">
+                        <li class="card card--vertical">
+                            <img src="./img/acessibilidadeTotal.svg" alt="" width="56" height="56">
+                            <h3>Acessibilidade total</h3>
+                            <p>Atendimento inclusivo e acessibilidade digital em todos os canais.</p>
+                        </li>
+
+                        <li class="card card--vertical">
+                            <img src="./img/amplaRede.svg" alt="" width="56" height="56">
+                            <h3>Ampla rede de hospitais</h3>
+                            <p>Clínicas de qualidade e laboratórios perto de você.</p>
+                        </li>
+
+                        <li class="card card--vertical">
+                            <img src="./img/preco.svg" alt="" width="56" height="56">
+                            <h3>Preços acessíveis</h3>
+                            <p>Sem sustos, com coparticipação transparente.</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <figure class="diferenciais__figure">
+                    <img src="./img/medicoConversando.webp" alt="Médico conversando com um paciente idoso durante uma consulta em um consultório" width="480" height="360">
+                    <figcaption>Atendimento humano, do primeiro contato à consulta.</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__inner">
+            <section aria-labelledby="footer-instituicao">
+                <h2 id="footer-instituicao">HealTec</h2>
+                <p>Operadora fictícia de plano de saúde criada para fins educacionais.</p>
+                <p>Registro ANS fictício nº 000000.</p>
+            </section>
+
+            <section aria-labelledby="footer-canais">
+                <h2 id="footer-canais">Emergência e Ouvidoria</h2>
+                <ul role="list">
+                    <li><a href="tel:08005551212">Emergência 24h: 0800 555 1212</a></li>
+                    <li><a href="tel:08005553434">Ouvidoria: 0800 555 3434</a></li>
+                    <li><a href="mailto:ouvidoria@healtec.example">ouvidoria@healtec.example</a></li>
+                </ul>
+            </section>
+
+            <nav aria-label="Navegação do rodapé">
+                <h2>Links</h2>
+                <ul role="list">
+                    <li><a href="index.html" aria-current="page">Início</a></li>
+                    <li><a href="planos.html">Planos e Coberturas</a></li>
+                    <li><a href="contato.html">Cotação e Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <p class="footer__copy">© <span id="anoAtual">2026</span> HealTec. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/script.js" defer></script>
+</body>
+</html>

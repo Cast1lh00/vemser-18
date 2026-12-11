@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Peça uma cotação de plano de saúde ou fale com o atendimento ao beneficiário da HealTec.">
+    <title>Cotação e Contato - HealTec</title>
+    <link rel="icon" href="./img/healtec-favicon.ico" sizes="any">
+    <link rel="icon" href="./img/healtec-favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
+
+        <div class="topbar">
+            <div class="topbar__inner">
+                <div class="topbar__controls" role="group" aria-label="Ajustes de acessibilidade">
+                    <button type="button" id="btnDiminuirFonte" aria-label="A-, diminuir tamanho da fonte">A-</button>
+                    <button type="button" id="btnVoltarAoNormal" aria-label="Normal, restaurar tamanho padrão da fonte">Normal</button>
+                    <button type="button" id="btnAumentarFonte" aria-label="A+, aumentar tamanho da fonte">A+</button>
+                    <button type="button" id="btnMudarContraste" aria-pressed="false">Alto Contraste</button>
+                </div>
+
+                <a class="topbar__emergency" href="tel:08005551212">
+                    Emergência 24h: 0800 555 1212
+                </a>
+            </div>
+        </div>
+
+        <div class="header">
+            <div class="header__inner">
+                <a class="logo" href="index.html">
+                    <img src="./img/healtec-favicon.svg" alt="" width="48" height="48">
+                    <span class="logo__text">
+                        HealTec
+                        <small>Seu plano de saúde</small>
+                    </span>
+                </a>
+
+                <nav class="nav" aria-label="Navegação principal">
+                    <a href="index.html">Início</a>
+                    <a href="planos.html">Planos e Coberturas</a>
+                    <a href="contato.html" aria-current="page">Cotação e Contato</a>
+                    <a href="#ouvidoria" class="nav__cta">Fale Conosco / Ouvidoria</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main id="conteudo-principal">
+        <section class="page-header" aria-labelledby="titulo-contato">
+            <div class="container">
+                <h1 id="titulo-contato">Cotação e Atendimento</h1>
+                <p>
+                    Preencha o formulário para receber uma proposta de plano de saúde
+                    ou falar com o atendimento ao beneficiário. Respondemos em até
+                    2 dias úteis.
+                </p>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="titulo-formulario">
+            <div class="container contato">
+                <div>
+                    <h2 id="titulo-formulario">Formulário de solicitação</h2>
+                    <p class="nota">Campos marcados com <span aria-hidden="true">*</span><span class="sr-only">asterisco</span> são obrigatórios.</p>
+
+                    <form class="form" id="form-contato" action="#" method="post" aria-labelledby="titulo-formulario">
+                        <fieldset class="grupo">
+                            <legend>Tipo de solicitação <span aria-hidden="true">*</span></legend>
+                            <div class="opcoes">
+                                <label class="opcao">
+                                    <input type="radio" name="tipo" value="cotacao" required checked>
+                                    Quero uma cotação
+                                </label>
+                                <label class="opcao">
+                                    <input type="radio" name="tipo" value="beneficiario">
+                                    Sou beneficiário e preciso de atendimento
+                                </label>
+                            </div>
+                        </fieldset>
+
+                        <fieldset class="grupo">
+                            <legend>Modalidade de interesse <span aria-hidden="true">*</span></legend>
+                            <div class="opcoes">
+                                <label class="opcao">
+                                    <input type="radio" name="modalidade" value="individual" required>
+                                    Individual
+                                </label>
+                                <label class="opcao">
+                                    <input type="radio" name="modalidade" value="familiar">
+                                    Familiar
+                                </label>
+                                <label class="opcao">
+                                    <input type="radio" name="modalidade" value="empresarial">
+                                    Empresarial
+                                </label>
+                            </div>
+                        </fieldset>
+
+                        <div class="form__grid">
+                            <div class="campo campo--cheio">
+                                <label for="nome">Nome completo <span aria-hidden="true">*</span></label>
+                                <input
+                                    type="text"
+                                    id="nome"
+                                    name="nome"
+                                    autocomplete="name"
+                                    minlength="3"
+                                    maxlength="100"
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="dica-nome">
+                                <p class="campo__dica" id="dica-nome">Informe nome e sobrenome, como no documento.</p>
+                            </div>
+
+                            <div class="campo">
+                                <label for="email">E-mail <span aria-hidden="true">*</span></label>
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    autocomplete="email"
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="dica-email">
+                                <p class="campo__dica" id="dica-email">Exemplo: nome@email.com</p>
+                            </div>
+
+                            <div class="campo">
+                                <label for="telefone">Telefone com DDD <span aria-hidden="true">*</span></label>
+                                <input
+                                    type="tel"
+                                    id="telefone"
+                                    name="telefone"
+                                    autocomplete="tel"
+                                    inputmode="tel"
+                                    pattern="\(?\d{2}\)?\s?9?\d{4}-?\d{4}"
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="dica-telefone">
+                                <p class="campo__dica" id="dica-telefone">Exemplo: (51) 99999-9999</p>
+                            </div>
+
+                            <div class="campo">
+                                <label for="nascimento">Data de nascimento <span aria-hidden="true">*</span></label>
+                                <input
+                                    type="date"
+                                    id="nascimento"
+                                    name="nascimento"
+                                    autocomplete="bday"
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="dica-nascimento">
+                                <p class="campo__dica" id="dica-nascimento">Usamos a idade para calcular o valor do plano.</p>
+                            </div>
+
+                            <div class="campo">
+                                <label for="cidade">Cidade <span aria-hidden="true">*</span></label>
+                                <input
+                                    type="text"
+                                    id="cidade"
+                                    name="cidade"
+                                    autocomplete="address-level2"
+                                    minlength="2"
+                                    maxlength="80"
+                                    required
+                                    aria-required="true">
+                            </div>
+
+                            <div class="campo">
+                                <label for="vidas">Número de pessoas no plano <span aria-hidden="true">*</span></label>
+                                <input
+                                    type="number"
+                                    id="vidas"
+                                    name="vidas"
+                                    inputmode="numeric"
+                                    min="1"
+                                    max="100"
+                                    value="1"
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="dica-vidas">
+                                <p class="campo__dica" id="dica-vidas">Entre 1 e 100 pessoas.</p>
+                            </div>
+
+                            <div class="campo campo--cheio">
+                                <label for="mensagem">Mensagem (opcional)</label>
+                                <textarea
+                                    id="mensagem"
+                                    name="mensagem"
+                                    rows="5"
+                                    maxlength="500"
+                                    aria-describedby="dica-mensagem"></textarea>
+                                <p class="campo__dica" id="dica-mensagem">Conte o que você precisa. Máximo de 500 caracteres.</p>
+                            </div>
+                        </div>
+
+                        <fieldset class="grupo">
+                            <legend>Como prefere ser contatado?</legend>
+                            <div class="opcoes">
+                                <label class="opcao">
+                                    <input type="checkbox" name="contato" value="telefone">
+                                    Telefone
+                                </label>
+                                <label class="opcao">
+                                    <input type="checkbox" name="contato" value="whatsapp">
+                                    WhatsApp
+                                </label>
+                                <label class="opcao">
+                                    <input type="checkbox" name="contato" value="email">
+                                    E-mail
+                                </label>
+                            </div>
+                        </fieldset>
+
+                        <div class="campo">
+                            <label class="opcao" for="consentimento">
+                                <input
+                                    type="checkbox"
+                                    id="consentimento"
+                                    name="consentimento"
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="dica-consentimento">
+                                <span>Concordo com o uso dos meus dados para contato sobre esta solicitação. <span aria-hidden="true">*</span></span>
+                            </label>
+                            <p class="campo__dica" id="dica-consentimento">Seus dados não serão compartilhados com terceiros.</p>
+                        </div>
+
+                        <button class="btn btn--primary" type="submit">Enviar solicitação</button>
+
+                        <p class="status" id="status-formulario" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+
+                <aside aria-labelledby="titulo-canais">
+                    <h2 id="titulo-canais">Prefere falar agora?</h2>
+
+                    <ul class="cards" role="list">
+                        <li class="card card--vertical">
+                            <h3>Emergência 24h</h3>
+                            <p><a class="card__phone" href="tel:08005551212">0800 555 1212</a></p>
+                            <p>Atendimento 24 horas, todos os dias.</p>
+                        </li>
+
+                        <li class="card card--vertical">
+                            <h3>Atendimento ao beneficiário</h3>
+                            <p><a href="https://wa.me/5551900000000">WhatsApp</a> ou <a href="tel:08005551212">telefone</a>.</p>
+                            <p>Segunda a sexta, das 8h às 18h.</p>
+                        </li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section class="section section--alt" id="ouvidoria" aria-labelledby="titulo-ouvidoria">
+            <div class="container">
+                <h2 id="titulo-ouvidoria">Ouvidoria</h2>
+                <p>
+                    Se você já falou com o atendimento e não ficou satisfeito, a nossa
+                    ouvidoria analisa o seu caso com independência e retorna em até
+                    5 dias úteis.
+                </p>
+                <ul class="lista">
+                    <li>Telefone: <a href="tel:08005553434">0800 555 3434</a></li>
+                    <li>E-mail: <a href="mailto:ouvidoria@healtec.example">ouvidoria@healtec.example</a></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__inner">
+            <section aria-labelledby="footer-instituicao">
+                <h2 id="footer-instituicao">HealTec</h2>
+                <p>Operadora fictícia de plano de saúde criada para fins educacionais.</p>
+                <p>Registro ANS fictício nº 000000.</p>
+            </section>
+
+            <section aria-labelledby="footer-canais">
+                <h2 id="footer-canais">Emergência e Ouvidoria</h2>
+                <ul role="list">
+                    <li><a href="tel:08005551212">Emergência 24h: 0800 555 1212</a></li>
+                    <li><a href="tel:08005553434">Ouvidoria: 0800 555 3434</a></li>
+                    <li><a href="mailto:ouvidoria@healtec.example">ouvidoria@healtec.example</a></li>
+                </ul>
+            </section>
+
+            <nav aria-label="Navegação do rodapé">
+                <h2>Links</h2>
+                <ul role="list">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="planos.html">Planos e Coberturas</a></li>
+                    <li><a href="contato.html" aria-current="page">Cotação e Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <p class="footer__copy">© <span id="anoAtual">2026</span> HealTec. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

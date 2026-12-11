@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="48" height="48" role="img" aria-label="Ícone de Acessibilidade Total">
+  <circle cx="32" cy="32" r="26" fill="#2563EB" />
+  <circle cx="32" cy="18" r="3.5" fill="#FFFFFF" />
+  <path fill="#FFFFFF" d="M18 25h28v3.5H35.5V48H32V36h-1v12h-3.5V28.5H18V25z" />
+</svg>

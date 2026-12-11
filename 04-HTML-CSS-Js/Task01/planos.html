@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça os planos Individual, Familiar e Empresarial da HealTec e consulte os prazos de carência e coberturas.">
+    <title>Planos e Coberturas - HealTec</title>
+    <link rel="icon" href="./img/healtec-favicon.ico" sizes="any">
+    <link rel="icon" href="./img/healtec-favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
+
+        <div class="topbar">
+            <div class="topbar__inner">
+                <div class="topbar__controls" role="group" aria-label="Ajustes de acessibilidade">
+                    <button type="button" id="btnDiminuirFonte" aria-label="A-, diminuir tamanho da fonte">A-</button>
+                    <button type="button" id="btnVoltarAoNormal" aria-label="Normal, restaurar tamanho padrão da fonte">Normal</button>
+                    <button type="button" id="btnAumentarFonte" aria-label="A+, aumentar tamanho da fonte">A+</button>
+                    <button type="button" id="btnMudarContraste" aria-pressed="false">Alto Contraste</button>
+                </div>
+
+                <a class="topbar__emergency" href="tel:08005551212">
+                    Emergência 24h: 0800 555 1212
+                </a>
+            </div>
+        </div>
+
+        <div class="header">
+            <div class="header__inner">
+                <a class="logo" href="index.html">
+                    <img src="./img/healtec-favicon.svg" alt="" width="48" height="48">
+                    <span class="logo__text">
+                        HealTec
+                        <small>Seu plano de saúde</small>
+                    </span>
+                </a>
+
+                <nav class="nav" aria-label="Navegação principal">
+                    <a href="index.html">Início</a>
+                    <a href="planos.html" aria-current="page">Planos e Coberturas</a>
+                    <a href="contato.html">Cotação e Contato</a>
+                    <a href="contato.html#ouvidoria" class="nav__cta">Fale Conosco / Ouvidoria</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main id="conteudo-principal">
+        <section class="page-header" aria-labelledby="titulo-planos">
+            <div class="container">
+                <h1 id="titulo-planos">Planos e Coberturas</h1>
+                <p>
+                    Escolha a modalidade que combina com a sua rotina. Todos os planos
+                    incluem consultas, exames e atendimento de urgência, com linguagem
+                    clara e sem letras miúdas.
+                </p>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="titulo-modalidades">
+            <div class="container">
+                <h2 id="titulo-modalidades">Modalidades de plano</h2>
+
+                <ul class="cards cards--3" role="list">
+                    <li class="card card--vertical">
+                        <img src="./img/planoIndividual.svg" alt="icone plano individual" width="56" height="56">
+                        <h3>Individual</h3>
+                        <p>Para quem quer cuidar da própria saúde com preço justo e atendimento rápido.</p>
+                        <ul class="lista">
+                            <li>Consultas e exames incluídos</li>
+                            <li>Telemedicina 24 horas</li>
+                            <li>Rede credenciada da sua região</li>
+                        </ul>
+                        <a class="btn btn--primary" href="contato.html">Cotar plano Individual</a>
+                    </li>
+
+                    <li class="card card--vertical">
+                        <img src="./img/planoFamiliar.svg" alt="icone plano individual" width="56" height="56">
+                        <h3>Familiar</h3>
+                        <p>Para proteger quem você ama, com cobertura para toda a família no mesmo contrato.</p>
+                        <ul class="lista">
+                            <li>Até 6 beneficiários</li>
+                            <li>Pediatria e acompanhamento de gestantes</li>
+                            <li>Desconto progressivo por dependente</li>
+                        </ul>
+                        <a class="btn btn--primary" href="contato.html">Cotar plano Familiar</a>
+                    </li>
+
+                    <li class="card card--vertical">
+                        <img src="./img/planoEmpresarial.svg" alt="icone plano individual" width="56" height="56">
+                        <h3>Empresarial</h3>
+                        <p>Para empresas que valorizam o bem-estar das equipes, a partir de 2 vidas.</p>
+                        <ul class="lista">
+                            <li>Carências reduzidas</li>
+                            <li>Gestão simples dos beneficiários</li>
+                            <li>Programas de prevenção e saúde ocupacional</li>
+                        </ul>
+                        <a class="btn btn--primary" href="contato.html">Cotar plano Empresarial</a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section section--alt" aria-labelledby="titulo-carencias">
+            <div class="container">
+                <h2 id="titulo-carencias">Prazos de carência e coberturas</h2>
+                <p>
+                    Carência é o tempo que você aguarda, após assinar o contrato, para usar
+                    determinado serviço. Veja os prazos de cada modalidade.
+                </p>
+
+                <div class="tabela" role="region" aria-labelledby="titulo-carencias" tabindex="0">
+                    <table>
+                        <caption>
+                            Prazos de carência por cobertura e modalidade de plano
+                        </caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Cobertura</th>
+                                <th scope="col">Individual</th>
+                                <th scope="col">Familiar</th>
+                                <th scope="col">Empresarial</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Urgência e emergência</th>
+                                <td>24 horas</td>
+                                <td>24 horas</td>
+                                <td>Sem carência</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Consultas médicas</th>
+                                <td>30 dias</td>
+                                <td>30 dias</td>
+                                <td>Sem carência</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Exames simples</th>
+                                <td>30 dias</td>
+                                <td>30 dias</td>
+                                <td>15 dias</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Exames de alta complexidade</th>
+                                <td>180 dias</td>
+                                <td>180 dias</td>
+                                <td>90 dias</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Internações e cirurgias</th>
+                                <td>180 dias</td>
+                                <td>180 dias</td>
+                                <td>90 dias</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Parto e pré-natal</th>
+                                <td>300 dias</td>
+                                <td>300 dias</td>
+                                <td>180 dias</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Doenças e lesões preexistentes</th>
+                                <td>24 meses</td>
+                                <td>24 meses</td>
+                                <td>12 meses</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p class="nota">
+                    Valores e prazos fictícios, criados apenas para fins educacionais.
+                </p>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="titulo-cta">
+            <div class="container">
+                <h2 id="titulo-cta">Ficou com dúvida?</h2>
+                <p>Fale com a nossa equipe ou peça uma cotação sem compromisso.</p>
+                <div class="hero__actions">
+                    <a class="btn btn--primary" href="contato.html">Solicitar cotação</a>
+                    <a class="btn btn--secondary" href="tel:08005551212">Ligar 0800 555 1212</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__inner">
+            <section aria-labelledby="footer-instituicao">
+                <h2 id="footer-instituicao">HealTec</h2>
+                <p>Operadora fictícia de plano de saúde criada para fins educacionais.</p>
+                <p>Registro ANS fictício nº 000000.</p>
+            </section>
+
+            <section aria-labelledby="footer-canais">
+                <h2 id="footer-canais">Emergência e Ouvidoria</h2>
+                <ul role="list">
+                    <li><a href="tel:08005551212">Emergência 24h: 0800 555 1212</a></li>
+                    <li><a href="tel:08005553434">Ouvidoria: 0800 555 3434</a></li>
+                    <li><a href="mailto:ouvidoria@healtec.example">ouvidoria@healtec.example</a></li>
+                </ul>
+            </section>
+
+            <nav aria-label="Navegação do rodapé">
+                <h2>Links</h2>
+                <ul role="list">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="planos.html" aria-current="page">Planos e Coberturas</a></li>
+                    <li><a href="contato.html">Cotação e Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <p class="footer__copy">© <span id="anoAtual">2026</span> HealTec. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="ringGrad" x1="15%" y1="15%" x2="85%" y2="85%">
+      <stop offset="0%" stop-color="#00B4E6" />
+      <stop offset="50%" stop-color="#00A896" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </linearGradient>
+    <linearGradient id="crossGrad" x1="20%" y1="10%" x2="80%" y2="90%">
+      <stop offset="0%" stop-color="#00B4E6" />
+      <stop offset="55%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#1E3A8A" />
+    </linearGradient>
+    <linearGradient id="checkGrad" x1="20%" y1="80%" x2="90%" y2="20%">
+      <stop offset="0%" stop-color="#00A896" />
+      <stop offset="60%" stop-color="#00B894" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+
+  
+  <path d="M 412 135 A 196 196 0 1 0 436 184" fill="none" stroke="url(#ringGrad)" stroke-width="34" stroke-linecap="round" />
+
+  
+  <path d="M 222 128 H 290 A 18 18 0 0 1 308 146 V 204 H 366 A 18 18 0 0 1 384 222 V 290 A 18 18 0 0 1 366 308 H 308 V 366 A 18 18 0 0 1 290 384 H 222 A 18 18 0 0 1 204 366 V 308 H 146 A 18 18 0 0 1 128 290 V 222 A 18 18 0 0 1 146 204 H 204 V 146 A 18 18 0 0 1 222 128 Z" fill="url(#crossGrad)" />
+
+  
+  <path d="M 164 246 L 238 276 C 288 214 362 162 456 138 C 368 186 296 254 248 346 Z" fill="#FFFFFF" />
+
+  
+  <path d="M 188 256 L 241 278 C 288 218 356 168 444 144 C 362 190 296 252 249 328 Z" fill="url(#checkGrad)" />
+</svg>
