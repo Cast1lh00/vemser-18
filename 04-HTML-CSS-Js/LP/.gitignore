@@ -1,0 +1,20 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Logs e temporários
+*.log
+*.tmp
+
+# Variáveis de ambiente (se um dia você usar chaves de API)
+.env
+.env.*
+
+# Dependências (só se você começar a usar npm)
+node_modules/
