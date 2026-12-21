@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* Foco visível para navegação por teclado (WCAG 2.4.7) */
+:focus-visible {
+  outline: 3px solid #1e3a8a;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Modo alto contraste: fundo branco, texto preto e links com contraste acima de 7:1 */
+.alto-contraste body {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+}
+.alto-contraste [class*="bg-"] {
+  background-color: #ffffff !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+.alto-contraste [class*="text-"] {
+  color: #000000 !important;
+}
+.alto-contraste [class*="border-"] {
+  border-color: #000000 !important;
+}
+.alto-contraste a {
+  color: #00005c !important;
+  text-decoration: underline !important;
+}
+.alto-contraste a.bg-blue-800 {
+  background-color: #00005c !important;
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+.alto-contraste button[aria-pressed="true"] {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+.alto-contraste :focus-visible {
+  outline: 4px solid #000000 !important;
+}
